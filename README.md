@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou a Lindsey 👩‍💻
 
-<!--
-**lindseyhelouise/lindseyhelouise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas na Gran Faculdade,
+em busca da minha primeira oportunidade em TI.
 
-Here are some ideas to get you started:
+## O que busco
+- Estágio em TI
+- Suporte Técnico / Help Desk
+- Analista de Sistemas Júnior
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Estudando agora
+- Redes e suporte
+- Lógica de programação e SQL
+- Git e GitHub
+
+## Também conheço
+Scrum, Kanban, Figma e Canva
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/lindseyhelouise/)
